@@ -1,7 +1,7 @@
 # -TripTales-Simple-Travel-Blog-
 TripTales is a simple travel blog website where users can write and share their travel stories. Built using HTML5, CSS, and JavaScript with basic form validation.
 
-## Website Screenshots
+## Website Images
 
 ![Screenshot 1](Screenshot%202026-12-04%20221359.png)
 
